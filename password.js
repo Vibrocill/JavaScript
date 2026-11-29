@@ -5,7 +5,7 @@ function generatePassword(length) {
 
     for (let i = 0; i < length; i++) {
         let randomIndex = Math.floor(Math.random() * charset.length);
-        password = password + charset[randomIndex];
+        password += charset[randomIndex];
     }
 
     console.log(password);
