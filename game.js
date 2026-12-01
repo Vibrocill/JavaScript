@@ -9,15 +9,12 @@ function rockPaperScissors(player) {
 
     if (player == computer) {
         console.log("Draw");
-    } else if (player == "rock" && computer == "scissors") {
+    } else if ((player == "rock" && computer == "scissors") || (player == "paper" && computer == "rock") || (player == "scissors" && computer == "paper")); {
         console.log("Won");
-    } else if (player == "paper" && computer == "rock") {
-        console.log("Won");
-    } else if (player == "scissors" && computer == "paper") {
-        console.log("Won");
-    } else {
-        console.log("Lost");
+  
     }
+        console.log("Lost");
+    
 }
 
 rockPaperScissors("rock");
